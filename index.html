@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice - JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="calculator-header">
+                <h1><i class="fas fa-calculator"></i> Calculatrice</h1>
+                <p>Calculatrice scientifique moderne</p>
+            </div>
+
+            <div class="display">
+                <div class="previous-operation"></div>
+                <div class="current-operation">0</div>
+            </div>
+
+            <div class="calculator-buttons">
+                <button class="btn clear" data-action="clear">C</button>
+                <button class="btn delete" data-action="delete">⌫</button>
+                <button class="btn operator" data-action="operator">%</button>
+                <button class="btn operator" data-action="operator">÷</button>
+
+                <button class="btn number" data-number="7">7</button>
+                <button class="btn number" data-number="8">8</button>
+                <button class="btn number" data-number="9">9</button>
+                <button class="btn operator" data-action="operator">×</button>
+
+                <button class="btn number" data-number="4">4</button>
+                <button class="btn number" data-number="5">5</button>
+                <button class="btn number" data-number="6">6</button>
+                <button class="btn operator" data-action="operator">-</button>
+
+                <button class="btn number" data-number="1">1</button>
+                <button class="btn number" data-number="2">2</button>
+                <button class="btn number" data-number="3">3</button>
+                <button class="btn operator" data-action="operator">+</button>
+
+                <button class="btn number zero" data-number="0">0</button>
+                <button class="btn decimal" data-action="decimal">.</button>
+                <button class="btn equals" data-action="calculate">=</button>
+            </div>
+
+            <div class="scientific-buttons">
+                <button class="btn scientific" data-action="scientific">(</button>
+                <button class="btn scientific" data-action="scientific">)</button>
+                <button class="btn scientific" data-action="scientific">sin</button>
+                <button class="btn scientific" data-action="scientific">cos</button>
+                <button class="btn scientific" data-action="scientific">tan</button>
+                <button class="btn scientific" data-action="scientific">log</button>
+                <button class="btn scientific" data-action="scientific">ln</button>
+                <button class="btn scientific" data-action="scientific">√</button>
+                <button class="btn scientific" data-action="scientific">x²</button>
+                <button class="btn scientific" data-action="scientific">x³</button>
+                <button class="btn scientific" data-action="scientific">π</button>
+                <button class="btn scientific" data-action="scientific">e</button>
+            </div>
+
+            <div class="calculator-footer">
+                <p>Utilisez les boutons ou votre clavier</p>
+                <div class="theme-toggle">
+                    <span>Thème sombre</span>
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="history">
+            <h3><i class="fas fa-history"></i> Historique</h3>
+            <div class="history-list">
+                <div class="history-item">
+                    <span class="calculation">2 + 3</span>
+                    <span class="result">= 5</span>
+                </div>
+                <div class="history-item">
+                    <span class="calculation">10 × 5</span>
+                    <span class="result">= 50</span>
+                </div>
+                <div class="history-item">
+                    <span class="calculation">√16</span>
+                    <span class="result">= 4</span>
+                </div>
+            </div>
+            <button class="btn clear-history" id="clearHistory">
+                <i class="fas fa-trash"></i> Effacer l'historique
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
